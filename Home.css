@@ -1,0 +1,72 @@
+.home {
+  min-height: calc(100vh - 70px);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 50px;
+
+  background: linear-gradient(
+    135deg,
+    #111,
+    #222,
+    #00343d
+  );
+
+  color: white;
+}
+
+.home-content {
+  max-width: 750px;
+}
+
+.home-small {
+  color: #00bcd4;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.home h1 {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.home h1 span {
+  color: #00bcd4;
+}
+
+.home h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.home-text {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #ccc;
+  margin-bottom: 30px;
+}
+
+.home button {
+  padding: 13px 30px;
+
+  border: none;
+  border-radius: 5px;
+
+  background: #00bcd4;
+  color: white;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.home button:hover {
+  background: #008fa1;
+  transform: translateY(-3px);
+}

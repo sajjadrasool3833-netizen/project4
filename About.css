@@ -1,0 +1,456 @@
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about {
+  width: 100%;
+  min-height: calc(100vh - 70px);
+
+  display: flex;
+  align-items: center;
+
+  padding: 30px 8%;
+
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(0, 188, 212, 0.12),
+      transparent 35%
+    ),
+    #f7f9fa;
+}
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.about-container {
+  width: 100%;
+  max-width: 1200px;
+
+  margin: auto;
+
+  display: flex;
+  align-items: center;
+
+  gap: 80px;
+}
+
+
+/* =========================
+   IMAGE
+========================= */
+
+.about-image {
+  flex: 1;
+
+  display: flex;
+  justify-content: center;
+}
+
+.image-box {
+  width: 350px;
+  height: 430px;
+
+  overflow: hidden;
+
+  border-radius: 25px;
+
+  position: relative;
+
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+.image-box::before {
+  content: "";
+
+  position: absolute;
+
+  top: 15px;
+  left: 15px;
+
+  width: 100%;
+  height: 100%;
+
+  border: 3px solid #00bcd4;
+
+  border-radius: 25px;
+
+  z-index: 0;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  display: block;
+
+  position: relative;
+
+  z-index: 1;
+
+  transition: 0.5s ease;
+}
+
+.image-box:hover img {
+  transform: scale(1.07);
+}
+
+
+/* =========================
+   CONTENT
+========================= */
+
+.about-content {
+  flex: 1;
+
+  max-width: 600px;
+}
+
+
+/* Small Heading */
+
+.about-small {
+  color: #00a8bd;
+
+  font-size: 17px;
+
+  font-weight: 700;
+
+  letter-spacing: 3px;
+
+  text-transform: uppercase;
+
+  margin-bottom: 12px;
+}
+
+
+/* Main Heading */
+
+.about-content h1 {
+  font-size: 48px;
+
+  line-height: 1.2;
+
+  color: #111;
+
+  margin-bottom: 25px;
+}
+
+.about-content h1 span {
+  color: #00a8bd;
+}
+
+
+/* Paragraph */
+
+.about-text {
+  color: #555;
+
+  font-size: 16px;
+
+  line-height: 1.8;
+
+  margin-bottom: 15px;
+}
+
+
+/* =========================
+   SKILLS
+========================= */
+
+.skills {
+  margin-top: 25px;
+}
+
+.skills h2 {
+  font-size: 22px;
+
+  color: #111;
+
+  margin-bottom: 15px;
+}
+
+.skill-list {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 10px;
+}
+
+.skill-list span {
+  padding: 8px 15px;
+
+  background: white;
+
+  border: 1px solid #ddd;
+
+  border-radius: 20px;
+
+  color: #333;
+
+  font-size: 14px;
+
+  transition: 0.3s;
+}
+
+.skill-list span:hover {
+  background: #00bcd4;
+
+  border-color: #00bcd4;
+
+  color: white;
+
+  transform: translateY(-3px);
+}
+
+
+/* =========================
+   EXPERIENCE
+========================= */
+
+.experience {
+  display: flex;
+
+  gap: 15px;
+
+  margin-top: 25px;
+}
+
+.experience-box {
+  min-width: 130px;
+
+  padding: 15px;
+
+  background:rgb(76, 175, 214);
+
+  border-radius: 10px;
+
+  text-align: center;
+
+  box-shadow:
+    0 5px 20px rgba(0, 0, 0, 0.06);
+
+  transition: 0.3s;
+}
+
+.experience-box:hover {
+  transform: translateY(-5px);
+}
+
+.experience-box h3 {
+  color: #1d2122;
+
+  font-size: 25px;
+
+  margin-bottom: 5px;
+}
+
+.experience-box p {
+  color: #ffffff;
+
+  font-size: 12px;
+}
+
+
+/* =========================
+   BOTTOM
+========================= */
+
+.about-bottom {
+  display: flex;
+
+  align-items: center;
+
+  gap: 25px;
+
+  margin-top: 30px;
+}
+
+
+/* Button */
+
+.about-btn {
+  padding: 13px 25px;
+
+  border: none;
+
+  border-radius: 6px;
+
+  background: #111;
+
+  color: white;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.about-btn:hover {
+  background: #00a8bd;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 8px 20px rgba(0, 188, 212, 0.3);
+}
+
+
+/* =========================
+   SOCIAL ICONS
+========================= */
+
+.social-icons {
+  display: flex;
+
+  gap: 10px;
+}
+
+.social-icons a {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  text-decoration: none;
+
+  border-radius: 50%;
+
+  background: #111;
+
+  color: white;
+
+  font-size: 14px;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background: #00bcd4;
+
+  transform: translateY(-4px);
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1000px) {
+
+  .about {
+    padding: 70px 5%;
+  }
+
+  .about-container {
+    gap: 45px;
+  }
+
+  .image-box {
+    width: 300px;
+    height: 380px;
+  }
+
+  .about-content h1 {
+    font-size: 40px;
+  }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 750px) {
+
+  .about {
+    padding: 60px 25px;
+  }
+
+  .about-container {
+    flex-direction: column;
+
+    text-align: center;
+
+    gap: 50px;
+  }
+
+  .about-image {
+    width: 100%;
+  }
+
+  .image-box {
+    width: 280px;
+    height: 350px;
+  }
+
+  .about-content {
+    width: 100%;
+  }
+
+  .about-content h1 {
+    font-size: 36px;
+  }
+
+  .skill-list {
+    justify-content: center;
+  }
+
+  .experience {
+    justify-content: center;
+
+    flex-wrap: wrap;
+  }
+
+  .about-bottom {
+    justify-content: center;
+
+    flex-wrap: wrap;
+  }
+
+}
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 450px) {
+
+  .about {
+    padding: 50px 18px;
+  }
+
+  .image-box {
+    width: 240px;
+    height: 310px;
+  }
+
+  .about-content h1 {
+    font-size: 30px;
+  }
+
+  .about-text {
+    font-size: 15px;
+  }
+
+  .experience-box {
+    min-width: 100px;
+  }
+
+}
+
